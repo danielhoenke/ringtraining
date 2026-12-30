@@ -8,7 +8,7 @@ Trainings-App für Turnringe, gemacht fürs Handy. Sie läuft als Web-App im Bro
 - **Übungen** mit Start- und Endbild, Anleitung und mehreren Schwierigkeitsstufen
 - **Trainingsbegleitung** mit Pausentimer, Wiederholungen und Verlauf
 - **Gemeinsame Wochenplanung** für Trainingstage, Abendessen und Einkaufsliste
-- **Rezepte** mit Kochmodus, viele davon mit Einstellungen für den Thermomix TM5
+- **65 Rezepte** mit Kochmodus, 23 davon mit Einstellungen für den Thermomix TM5
 
 ## Installieren
 
